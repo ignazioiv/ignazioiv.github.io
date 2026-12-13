@@ -1,0 +1,94 @@
+/* Discografia Ignazio IV — canzoni.html */
+:root {
+  --paper: #f2f0e8;
+  --ink: #171914;
+  --muted: #77786e;
+  --acid: #d8ff3e;
+  --line: rgba(23, 25, 20, .18);
+  --mono: "DM Mono", monospace;
+  --display: "Space Grotesk", "Manrope", sans-serif;
+  --body: "Manrope", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--body); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.music-notice, .eyebrow, .notice-code, .music-meta, .section-kicker, .catalogue-count, .song-card-meta, .cover-open, .music-cta > span, .music-cta > a, .music-footer > span, .music-footer > a:last-child {
+  font-family: var(--mono); letter-spacing: .08em;
+}
+.music-notice { min-height: 34px; padding: 9px 5.2%; background: var(--acid); display: flex; align-items: center; gap: 9px; font-size: 9px; font-weight: 500; }
+.notice-dot { width: 7px; height: 7px; background: var(--ink); border-radius: 50%; }
+.notice-code { margin-left: auto; font-size: 8px; }
+.music-header { height: 86px; padding: 0 5.2%; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+.music-wordmark, .track-wordmark { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 700 10px/1.05 var(--display); letter-spacing: .08em; }
+.music-symbol, .track-symbol { width: 38px; height: 38px; border: 1px solid var(--ink); border-radius: 50%; display: grid; place-items: center; font: 700 16px var(--display); }
+.music-symbol span, .track-symbol span { color: #879d20; }
+.wordmark-dot { color: #91a92b; }
+.back-home { text-decoration: none; font: 10px var(--mono); border-bottom: 1px solid var(--ink); padding-bottom: 6px; }
+.music-hero { padding: 66px 8.3% 35px; border-bottom: 1px solid var(--line); }
+.eyebrow { display: flex; gap: 22px; color: var(--muted); margin: 0 0 48px; font-size: 9px; }
+.eyebrow span:first-child { color: var(--ink); }
+.music-hero-row { display: flex; align-items: end; justify-content: space-between; gap: 35px; }
+.music-hero h1 { margin: 0; font: 600 clamp(68px, 10vw, 132px)/.82 var(--display); letter-spacing: -.09em; }
+.music-hero h1 span { color: #8ba11e; }
+.music-hero h1 sup { color: #8ba11e; font: 500 18px var(--mono); vertical-align: top; letter-spacing: 0; }
+.music-hero-row > p { max-width: 290px; margin: 0 0 8px; color: #65665d; font-size: 13px; line-height: 1.8; }
+.music-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 8px; margin-top: 65px; }
+.catalogue { padding: 75px 8.3% 105px; }
+.catalogue-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 35px; }
+.section-kicker { color: var(--muted); font-size: 8px; margin: 0 0 15px; }
+.catalogue-heading h2, .lyrics-heading h2 { margin: 0; font: 600 clamp(45px, 6vw, 72px)/.95 var(--display); letter-spacing: -.07em; }
+.catalogue-heading h2 span, .lyrics-heading h2 span { color: #8ba11e; }
+.catalogue-count { color: var(--muted); font-size: 8px; }
+.song-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.song-card { min-width: 0; }
+.song-cover-link { display: block; position: relative; overflow: hidden; background: #e2e0d6; aspect-ratio: 1 / 1; }
+.song-cover { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .45s cubic-bezier(.2,.7,.2,1), filter .3s; }
+.song-cover-link:hover .song-cover { transform: scale(1.045); filter: brightness(.78); }
+.cover-open { position: absolute; left: 18px; bottom: 17px; color: #fff; font-size: 9px; opacity: 0; transform: translateY(7px); transition: opacity .25s, transform .25s; }
+.cover-open span { margin-left: 12px; font-size: 15px; }
+.song-cover-link:hover .cover-open, .song-cover-link:focus-visible .cover-open { opacity: 1; transform: translateY(0); }
+.song-card-info { padding-top: 16px; }
+.song-card-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: 8px; }
+.song-card h3 { margin: 10px 0 7px; font: 600 25px var(--display); letter-spacing: -.045em; }
+.song-card h3 a { text-decoration: none; }
+.song-card h3 a:hover { text-decoration: underline; text-decoration-color: #8ba11e; text-underline-offset: 4px; }
+.song-card-info > p { margin: 0; color: #65665d; font-size: 11px; line-height: 1.7; }
+.music-cta { padding: 45px 8.3%; background: #e8e7dc; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.music-cta > span { font-size: 8px; }
+.music-cta p { color: #65665d; font-size: 11px; }
+.music-cta > a { text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 7px; font-size: 9px; white-space: nowrap; }
+.music-cta > a span { margin-left: 12px; }
+.music-footer { padding: 28px 5.2% 20px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+.music-footer > a:first-child { text-decoration: none; font: 700 12px var(--display); }
+.music-footer > a:first-child span { color: #91a92b; }
+.music-footer > span, .music-footer > a:last-child { color: var(--muted); font-size: 8px; text-decoration: none; }
+@media (max-width: 800px) {
+  .music-hero, .catalogue { padding-left: 6%; padding-right: 6%; }
+  .song-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 17px; }
+  .music-cta { padding-left: 6%; padding-right: 6%; flex-wrap: wrap; }
+}
+@media (max-width: 560px) {
+  .music-notice { font-size: 7px; padding-inline: 4%; }
+  .notice-code { display: none; }
+  .music-header { height: 72px; padding-inline: 5%; }
+  .music-symbol { width: 33px; height: 33px; }
+  .music-hero { padding-top: 43px; }
+  .eyebrow { font-size: 7px; gap: 12px; margin-bottom: 38px; }
+  .music-hero-row { display: block; }
+  .music-hero h1 { font-size: clamp(68px, 17vw, 92px); }
+  .music-hero-row > p { margin-top: 28px; }
+  .music-meta { margin-top: 42px; font-size: 7px; }
+  .catalogue { padding-top: 53px; padding-bottom: 68px; }
+  .catalogue-heading { align-items: start; gap: 15px; }
+  .catalogue-count { text-align: right; line-height: 1.6; }
+  .song-grid { grid-template-columns: 1fr 1fr; gap: 25px 12px; }
+  .song-card h3 { font-size: 19px; }
+  .song-card-info > p { font-size: 10px; }
+  .cover-open { opacity: 1; transform: none; font-size: 7px; left: 10px; bottom: 10px; }
+  .music-cta { display: block; padding-top: 35px; padding-bottom: 35px; }
+  .music-cta p { margin: 12px 0 22px; }
+  .music-footer { padding-inline: 6%; }
+  .music-footer > span { flex-basis: 100%; order: 3; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition-duration: .01ms !important; } }

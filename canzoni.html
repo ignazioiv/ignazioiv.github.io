@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0e8">
+  <meta name="description" content="La discografia — più o meno ufficiale — di Ignazio IV Tedesco.">
+  <title>Le canzoni — Ignazio IV Tedesco</title>
+  <link rel="icon" href="immagini/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stili/canzoni.css">
+</head>
+<body>
+  <div class="music-notice">
+    <span class="notice-dot"></span>
+    ARCHIVIO MUSICALE — OPERE DI DUBBIA UTILITÀ PUBBLICA
+    <span class="notice-code">LATO A / IGNAZIO IV</span>
+  </div>
+
+  <header class="music-header">
+    <a class="music-wordmark" href="index.html" aria-label="Torna alla homepage">
+      <span class="music-symbol">I<span>V</span></span>
+      <span>IGNAZIO<br>TEDESCO<span class="wordmark-dot">.</span></span>
+    </a>
+    <a class="back-home" href="index.html">← TORNA AL SITO</a>
+  </header>
+
+  <main>
+    <section class="music-hero">
+      <p class="eyebrow"><span>01 / DISCOGRAFIA</span><span>IL REPERTORIO UFFICIALE, FORSE</span></p>
+      <div class="music-hero-row">
+        <h1>Grandi<br><span>successi.</span><sup>™</sup></h1>
+        <p>Musica, emozioni e scelte artistiche che qualcuno dovrà pur spiegare. Premi una copertina per entrare nel mondo del brano.</p>
+      </div>
+      <div class="music-meta"><span>COLLEZIONE APERTA</span><span>AGGIORNATA PERIODICAMENTE</span></div>
+    </section>
+
+    <section class="catalogue" aria-labelledby="catalogue-title">
+      <div class="catalogue-heading">
+        <div>
+          <p class="section-kicker">02 / LE PUBBLICAZIONI</p>
+          <h2 id="catalogue-title">La raccolta<span>.</span></h2>
+        </div>
+        <p class="catalogue-count">01 — BRANO INSERITO</p>
+      </div>
+
+      <div class="song-grid">
+        <!-- MODELLO BRANO: duplica questo article per aggiungere una nuova canzone. -->
+        <article class="song-card">
+          <a class="song-cover-link" href="canzoni/che_ignazio.html" aria-label="Apri la pagina della canzone Che Ignazio">
+            <img class="song-cover" src="immagini/che_ignazio.png" alt="Copertina della canzone Che Ignazio">
+            <span class="cover-open">ASCOLTA / LEGGI <span aria-hidden="true">↗</span></span>
+          </a>
+          <div class="song-card-info">
+            <div class="song-card-meta"><span>SINGOLO · 01</span><span>2026</span></div>
+            <h3><a href="canzoni/che_ignazio.html">Che Ignazio</a></h3>
+            <p><!-- Inserisci qui una breve descrizione ironica del brano. -->Una presentazione musicale di dubbia necessità.</p>
+          </div>
+        </article>
+
+        <!--
+          PER AGGIUNGERE UN BRANO:
+          1. Duplica il blocco <article class="song-card">...</article>.
+          2. Crea la relativa pagina in canzoni/nome_brano.html.
+          3. Metti la copertina in immagini/ oppure in canzoni/copertine/.
+          4. Aggiorna href, src, alt, titolo, numero, anno e descrizione.
+        -->
+      </div>
+    </section>
+
+    <section class="music-cta">
+      <span>NON HAI ANCORA SENTITO ABBASTANZA?</span>
+      <p>Il catalogo è in espansione. La qualità è sotto indagine.</p>
+      <a href="index.html">TORNA A CONOSCERE IGNAZIO <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="music-footer">
+    <a href="index.html">IGNAZIO IV TEDESCO<span>.</span></a>
+    <span>DISCografia NON CERTIFICATA · © 2026</span>
+    <a href="#">TORNA SU ↑</a>
+  </footer>
+</body>
+</html>
